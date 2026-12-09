@@ -1,0 +1,116 @@
+<html> 
+<head><link rel="stylesheet" href="style.css">
+
+   <script type="text/javascript">
+function validate(form){
+var number = form.number.value;
+var numbers = form.numbers.value;
+var section = form.section.value;
+var quantity = form.quantity.value;
+var type = form.type.value;
+ <!--var  SecurityCode= form.SecurityCode.value-->
+var check = /^[a-zA-Z\ \']+$/;
+var isNumeric = /^[0-9]+$/;
+var emailExp = /^[\w\-\.\+]+\@[a-zA-Z0-9\.\-]+\.[a-zA-z0-9]{2,4}$/;
+ var check = /^[a-zA-Z\ \']+$/;
+ var isNumeric = /^[0-9]+$/;
+if (!isNumeric.test(number))
+  {
+  alert("Please Enter Only number For Your approval number  ");
+  return false;
+ }
+ var isNumeric = /^[0-9]+$/;
+ if (!isNumeric.test(numbers))
+  {
+  alert("Please Enter Only number For Your requisition number  ");
+  return false;
+ }
+ 
+ var check = /^[a-zA-Z\ \']+$/;
+ 
+ if (!check.test(section))
+  {
+  alert("Please Enter Only letter For Your requisition section  ");
+  return false;
+ }
+ if (!isNumeric.test(quantity))
+  {
+  alert("Please Enter Only number For Your quantity  ");
+  return false;
+ }
+ if (!check.test(type))
+  {
+  alert("Please Enter Only letter For Your requisition type  ");
+  return false;
+ }
+ 
+
+  
+ return true;
+}
+</script>
+</head>
+<body bgcolor="#999999">
+
+
+<table>
+<tr>
+
+<td width=580>
+<table bgcolor="#999999" width=700>
+<tr><td>
+
+<I><h2 align="center">Requisition Approval</h2></I>
+<table border=1 align="center">
+<tr><td>
+<table bgcolor="#666666" align="center" >
+<form action="searchapprov.php" method="post">
+<tr><td> search with Approval Number</td><td><input type="text" name="approval">
+<input type="submit"value="search"></td></tr></form>
+<form action="deleteapprov.php" method="post">
+<tr><td>Delete with Approval Number </td><td><input type="text" name="approval">
+<input type="submit"value="Delete approved"></td></tr>
+</form>
+</table>
+</td></tr>
+</table>
+<table  align="center" bgcolor="#CCCCCC" ><tr><td>
+<form action="approval.php" method="post" onSubmit="return validate(this);">
+<table width=500>
+<tr><td>
+Approval Number:  </td><td>  <input type="text" name="number" ><br></td></tr>
+<tr><td>
+Requisition Number:  </td><td>  <input type="text" name="numbers" ><br></td></tr>
+<tr><td>
+Requisition section:  </td><td>  <input type="text" name="section" ><br></td></tr>
+<tr><td>
+Quantity: </td><td> <input type="text" name="quantity" ><br></td></tr>
+<tr><td>
+Requisition type: </td><td><input type="text" name="type" ><br></td></tr>
+<tr><td>
+Requisition Date: </td><td><input type="text" name="date1"> </td></tr>
+<tr><td>
+Approved:  </td><td><select name="approve"><br>
+                  <option >Approved </option>
+                  <option >Not Approved</option>
+                  </select> <br> </td></tr>
+<tr><td>
+Approved Date: </td><td><input type="text" name="date">  </td></tr>
+</td></tr></table>
+</table>
+</td>
+</tr>
+</body>
+<table align="center"><tr><td bgcolor="#3399FF">
+<td><input type="submit"value="Insert approved"> </td> 
+ </form></td></td><td><form action="updapp3.html" method="post"><td><input type="submit"value="Upateapproved"></td></form> <td><input type="reset"value="Reset"></tr></table>
+
+
+
+</td>
+</tr>
+
+
+</table>
+</body>
+<html>

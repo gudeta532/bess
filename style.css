@@ -1,0 +1,15 @@
+BODY{font-family:arial;font-size:20pt;color:black}
+h1{color:green}
+
+a:hover{
+	color:#3399FF;
+	background:brown;
+	text-decoration:underline;
+}
+a:link{text-decoration:none;
+}
+a:visited{text-decoration:none;
+div.insert{
+         text-decoration:none;
+		  
+}

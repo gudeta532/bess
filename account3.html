@@ -1,0 +1,65 @@
+<html>
+<head>
+<script type="text/javascript">
+function validate(form){
+var Firstname = form.username.value;
+var  Lastname= form.lname.value;
+var  email= form.email.value;
+var password = form.password.value;
+var confirmpassword = form.confirmpassword.value;
+ <!--var  SecurityCode= form.SecurityCode.value-->
+var check = /^[a-zA-Z\ \']+$/;
+var isNumeric = /^[0-9]+$/;
+var emailExp = /^[\w\-\.\+]+\@[a-zA-Z0-9\.\-]+\.[a-zA-z0-9]{2,4}$/;
+if (!check.test(Firstname))
+
+  {
+  alert("Please Enter Only Letters For Your  Firstname ");
+  return false;
+ }
+ var check = /^[a-zA-Z\ \']+$/;
+if (!check.test(Lastname))
+
+  {
+  alert("Please Enter Only Letters For Your Lastname  ");
+  return false;
+ }
+  check = /^[a-zA-Z\ \']+$/;
+if(password=="")
+ {
+  alert("You must enter Your Password");
+  return false;
+ }
+ if(password!=confirmpassword)
+ {
+  alert("password did not much");
+  return false;
+ }
+var emailExp = /^[\w\-\.\+]+\@[a-zA-Z0-9\.\-]+\.[a-zA-z0-9]{2,4}$/;
+if(!emailExp.test(email))
+  {
+    alert("Please Enter A Valid Email Address ");
+     return false;  
+
+ }
+ return true;
+}
+</script>
+
+</head>
+<body>
+
+<table> <form action="f3.php" method="post" onSubmit="return validate(this);" >
+<h5 bgcolor="yellow" >Please Create your Account </h5>
+<tr><td>First Name</td><td><input type="text" name="username" onfocus="if(this.value == 'Firstname1') { this.value = ''; }" onblur="if(this.value == '') { this.value = 'Firstname1'; }" value="Firstname1"  /></td></tr>
+<tr><td> Last Name</td><td><input type="text" name="lname" onfocus="if(this.value == 'lastname2') { this.value = ''; }" onblur="if(this.value == '') { this.value = 'lastname2'; }" value="lastname2"  /></td></tr>
+<tr><td> Email</td><td><input type="text" name="email" onfocus="if(this.value == 'email') { this.value = ''; }" onblur="if(this.value == '') { this.value = 'email'; }" value="email"  /></td></tr>	
+<tr><td>password</td><td><input type="password" name="password" onfocus="if(this.value == 'password') { this.value = ''; }" onblur="if(this.value == '') { this.value = 'password'; }" value="password"  /></td></tr>
+<tr><td>Confirm password</td><td><input type="password" name="confirmpassword" onfocus="if(this.value == 'password') { this.value = ''; }" onblur="if(this.value == '') { this.value = 'password'; }" value="password"  /></td></tr>
+<tr><td><input type="submit" value="create"/><input type="reset" value="Delete" ></td></tr>
+  </form>
+  
+</table>
+</form>
+</body>
+</html>

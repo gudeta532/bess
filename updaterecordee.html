@@ -1,0 +1,97 @@
+<html> 
+<head><link rel="stylesheet" href="style.css">
+<script type="text/javascript">
+<!--
+function alpha(e) {
+var k;
+document.all ? k = e.keyCode : k = e.which;
+return ((k > 64 && k < 91) || (k > 96 && k < 123) || k == 8);
+alert('not char');
+}
+// -->
+</script>
+<SCRIPT language=Javascript>
+      <!--
+      function isNumberKey(evt)
+      {
+         var charCode = (evt.which) ? evt.which : event.keyCode
+         if (charCode > 31 && (charCode < 48 || charCode > 57))
+            return false;
+            
+         return true;
+		 alert("please enter number only");
+      }
+      //-->
+   </SCRIPT>
+</head>
+<body bgcolor="#999999">
+<table  bgcolor="#999999"><tr>
+<td widht=0><table >
+<h3><marquee bgcolor="#669900">Haramaya University Personnel Management Form</marquee></h3><br>
+<tr><td>
+<table ><tr>
+<td><table  bgcolor="#999999">
+<tr><td>
+<form action="updaterecord.php" method="post">
+</td></tr>
+<tr><td>
+First Name:</td><td><input type="text" name="name" onkeypress="return alpha(event)"></td>
+<td>sex:</td>
+           <td>
+<select name="sex">
+            <option >Male</option>
+            <option >Female</option>
+</select>
+</td></tr>
+<tr><td>Middle Name:</td><td><input type="text" name="midle" onkeypress="return alpha(event)"></td>
+             <td>Registration Date:</td><td><input type="text" name="date"></td></tr>
+<tr><td>Last Name:</td><td> <input type="text" name="last" onkeypress="return alpha(event)"></td>
+            <td>Birth Date</td><td><input type="text" name="birth"></td></tr>
+<tr><td>Age:</td><td><input type="text" name="age" onkeypress="return isNumberKey(event)"></td>
+          <td>JOA-Number</td><td><input type="text" name="job"></td></tr></tr>
+<tr><td>Nationality:</td><td><input type="text" name="nation" onkeypress="return alpha(event)"></td></tr>
+<tr><td>Marital Status:</td><td><input type="text" name="status" onkeypress="return alpha(event)"></td></tr>    
+</table></td></tr></table>
+</td>
+<td><table  bgcolor="#999999"><tr><td><table><tr><td>
+<tr><td>
+<h2><i>External Information</i></h2>
+<tr><td>Type of Education:</td><td><input type="text" name="education" onkeypress="return alpha(event)"></td></tr>
+<tr><td>Department:             </td><td> <input type="text" name="department" onkeypress="return alpha(event)"></td></tr>
+<tr><td>Previous Employee:           </td><td><input type="text" name="employee" onkeypress="return alpha(event)"></td></tr>
+<tr><td>Position Title:           </td><td><input type="text" name="position" onkeypress="return alpha(event)"></td></tr>
+<tr><td>Level Of Education:           </td><td><input type="text" name="level" onkeypress="return alpha(event)"></td></tr>
+</td></tr></table></td></tr></table> </td>
+</table>
+</tr>
+<tr><td><table  bgcolor="#999999"><tr><td>
+<table><tr><td><h2><i>Temporary Address</i></h2></td></tr>
+<tr><td>country:</td><td><select name="term">
+            <option >Ethiopia</option>
+            <option >Canada</option>
+	    <option >India</option>
+</select>
+</td><td>Home Phone::</td><td><input type="text" name="phone" onkeypress="return isNumberKey(event)"></td></tr>
+<tr><td>state:</td><td><input type="text" name="state" onkeypress="return alpha(event)"></td><td>Office phone::</td><td><input type="text" name="office" onkeypress="return isNumberKey(event)"></td></tr>
+<tr><td>Zone:             </td><td> <input type="text" name="zone" onkeypress="return alpha(event)"></td></tr>
+<tr><td>City:           </td><td><input type="text" name="city" onkeypress="return alpha(event)"></td><td>Mobile Phone::</td><td><input type="text" name="mobile" onkeypress="return isNumberKey(event)"></td></</tr>
+<tr><td>Woreda:   </td><td> <input type="text" name="woreda" onkeypress="return alpha(event)"></td><td>Postal Address::</td><td><input type="text" name="postal" onkeypress="return alpha(event)"></td>
+</tr>
+<tr><td>Kebele:       </td><td><input type="text" name="kebele" onkeypress="return alpha(event)"></td><td>Applicant ID::</td><td><input type="text" name="applicant"></td></tr>
+</td></tr></table></td></tr></table></td>
+<tr><td align="center" bgcolor="#6666FF">
+<input type="submit"value="Update"> 
+ <input type="reset"value="Reset">
+ </td></tr>
+ 
+</table> 
+
+</form> 
+</td></tr>
+</td></tr></table></td></tr></table></td>
+</tr></tr>
+</table>
+</td></tr></tr>
+</table><br>
+</body>
+<html>

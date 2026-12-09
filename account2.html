@@ -1,0 +1,60 @@
+<html>
+<head>
+<script type="text/javascript">
+function validate(form){
+var Firstname = form.username.value;
+var  Lastname= form.lname.value;
+var  email= form.email.value;
+var password = form.password.value;
+
+ <!--var  SecurityCode= form.SecurityCode.value-->
+var check = /^[a-zA-Z\ \']+$/;
+var isNumeric = /^[0-9]+$/;
+var emailExp = /^[\w\-\.\+]+\@[a-zA-Z0-9\.\-]+\.[a-zA-z0-9]{2,4}$/;
+if (!check.test(Firstname))
+
+  {
+  alert("Please Enter Only Letters For Your  Firstname ");
+  return false;
+ }
+ var check = /^[a-zA-Z\ \']+$/;
+if (!check.test(Lastname))
+
+  {
+  alert("Please Enter Only Letters For Your Lastname  ");
+  return false;
+ }
+  check = /^[a-zA-Z\ \']+$/;
+if(password=="")
+ {
+  alert("You must enter Your Password");
+  return false;
+ }
+var emailExp = /^[\w\-\.\+]+\@[a-zA-Z0-9\.\-]+\.[a-zA-z0-9]{2,4}$/;
+if(!emailExp.test(email))
+  {
+    alert("Please Enter A Valid Email Address ");
+     return false;  
+
+ }
+ return true;
+}
+</script>
+
+</head>
+<body>
+
+<table> <form action="f2.php" method="post" onSubmit="return validate(this);">
+<h5 bgcolor="yellow" >Please Create your Account</h5>
+<tr><td>Enter your First Name:</td><td><input type="text" name="username" ></td></tr>
+<tr><td>Enter your Last Name:</td><td> <input type="text" name="lname" ></td></tr>
+<tr><td>Enter your  Email:   </td><td> <input type="text" name="email" ></td></tr>	
+<tr><td>Enter your password  :</td><td><input type="password" name="password"></td></tr>
+<tr><td><input type="submit" value="create"/>
+  <td colspan="2" align="right"><input type="reset" value="Delete" ></td>
+  </form>
+  <td><form action="Sign Out.php" method="post"></td>
+</table>
+</form>
+</body>
+</html>

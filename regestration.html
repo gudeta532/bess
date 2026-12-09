@@ -1,0 +1,352 @@
+<html> 
+<head><link rel="stylesheet" href="style.css">
+<script type="text/javascript">
+function validate(form){
+var name = form.name.value;
+var middle = form.midle.value;
+var last = form.last.value;
+//var number = form.date1.value;
+var age = form.age.value;
+var Joa = form.job.value;
+var nation = form.nation.value;
+var Marital = form.status.value;
+var Type = form.education.value;
+var Department = form.department.value;
+var Previous = form.employee.value;
+var Position = form.position.value;
+var Level = form.level.value;
+var home = form.phone.value;
+var State = form.state.value;
+var office= form.office.value;
+var Zone = form.zone.value;
+var city = form.city.value;
+var Mobile = form.mobile.value;
+var Woreda = form.woreda.value;
+var Postal = form.postal.value;
+var kebele = form.kebele.value;
+var Applicant = form.applicant.value;
+
+ <!--var  SecurityCode= form.SecurityCode.value-->
+var check = /^[a-zA-Z\ \']+$/;
+var isNumeric = /^[0-9]+$/;
+var emailExp = /^[\w\-\.\+]+\@[a-zA-Z0-9\.\-]+\.[a-zA-z0-9]{2,4}$/;
+ var check = /^[a-zA-Z\ \']+$/;
+ var isNumeric = /^[0-9]+$/;
+if (!check.test(name))
+  {
+  alert("Please Enter Only letter For Your First name  ");
+  return false;
+ }
+ var isNumeric = /^[0-9]+$/;
+ if (!check.test(middle))
+  {
+  alert("Please Enter Only letter for Middle name  ");
+  return false;
+ }
+ var check = /^[a-zA-Z\ \']+$/;
+ 
+ if (!check.test(last))
+  {
+  alert("Please Enter Only letter For last name  ");
+  return false;
+ }  
+ if (!isNumeric.test(age))
+  {
+  alert("Please Enter Only number for age ");
+  return false;
+ }
+ if(age > 100 || age < 18)
+  {
+  alert("age must be between 18 and 100");
+  return false;
+  }
+ var check = /^[a-zA-Z\ \']+$/;
+ 
+ if (!isNumeric.test(Joa))
+  {
+  alert("Please Enter Only numbers For Job number  ");
+  return false;
+ }  
+ if (!check.test(nation))
+  {
+  alert("Please Enter Only letter for nationality ");
+  return false;
+ }
+ 
+ var check = /^[a-zA-Z\ \']+$/;
+ 
+ if (!check.test(Marital))
+  {
+  alert("Please Enter Only letter For Marital status  ");
+  return false;
+   }  
+  if (!check.test(Type))
+  {
+  alert("Please Enter Only letter for Types of education ");
+  return false;
+ }
+ 
+ var check = /^[a-zA-Z\ \']+$/;
+ 
+ if (!check.test(Department))
+  {
+  alert("Please Enter Only letter For Department  ");
+  return false;
+ }
+ 
+  if (!check.test(Previous))
+  {
+  alert("Please Enter Only letter for Previous Employee ");
+  return false;
+ }
+ 
+ var check = /^[a-zA-Z\ \']+$/;
+ 
+ if (!check.test(Position))
+  {
+  alert("Please Enter Only letter For Position Title  ");
+  return false;
+ }
+ 
+  if (!check.test(Level))
+  {
+  alert("Please Enter Only letter for Levelof Education ");
+  return false;
+ }
+ 
+ var check = /^[a-zA-Z\ \']+$/;
+ if (!isNumeric.test(home))
+  {
+  alert("Please Enter Only letter for Home phone ");
+  return false;
+ }
+ var len = home.length;
+ if(len != 10 ){
+   alert("Please Enter Only 10 digit for home phone");
+  return false;
+ }
+ if (!check.test(State))
+  {
+  alert("Please Enter Only letter for state ");
+  return false;
+ }
+ if (!isNumeric.test(office))
+  {
+  alert("Please Enter Only number for Office ");
+  return false;
+ }
+  var len = office.length;
+ if(len != 10 ){
+   alert("Please Enter Only 10 digit for office phone");
+  return false;
+ }
+ if (!check.test(Zone))
+  {
+  alert("Please Enter Only letter for zone ");
+  return false;
+ }
+ if (!check.test(city))
+  {                                                                                                                                                                                                                                                                                                         
+  alert("Please Enter Only letter for city ");
+  return false;
+ }
+ if (!isNumeric.test(Mobile))
+  {
+  alert("Please Enter Only number for Mobile ");
+  return false;
+ }
+  var len = Mobile.length;
+ if(len != 10 ){
+   alert("Please Enter Only 10 digit for mobile phone");
+  return false;
+ }
+ if (!check.test(Woreda))
+  {
+  alert("Please Enter Only letter for Woreda ");
+  return false;
+ }
+ if (!check.test(Postal))
+  {
+  alert("Please Enter Only letter for postal address ");
+  return false;
+ }
+ if (!check.test(kebele))
+  {
+  alert("Please Enter Only letter for kebele ");
+  return false;
+ }
+ if (!check.test(Applicant))
+  {
+  alert("Please Enter Only letter for Applicant ");
+  return false;
+ }
+ return true;
+}
+</script>
+<script type="text/javascript">
+<!--
+function alpha(e) {
+var k;
+document.all ? k = e.keyCode : k = e.which;
+return ((k > 64 && k < 91) || (k > 96 && k < 123) || k == 8);
+alert("not char");
+}
+// -->
+</script>
+<SCRIPT language=Javascript>
+      <!--
+      function isNumberKey(evt)
+      {
+         var charCode = (evt.which) ? evt.which : event.keyCode
+         if (charCode > 31 && (charCode < 48 || charCode > 57))
+            return false;
+         return true;
+		 
+      }
+      //-->
+   </SCRIPT>
+ <script Language="JavaScript">
+<!-- 
+function Length_TextField_Validator()
+{
+
+if ((form_name.phone.value.length < 10) || (form_name.phone.value.length > 12))
+{
+
+mesg = "You have entered " + form_name.phone.value.length + " character(s) on home phone\n"
+mesg = mesg + "Valid entries are between 10 and 12 characters.\n"
+mesg = mesg + "Please verify your input and submit again."
+alert(mesg);
+// Place the cursor on the field for revision
+form_name.phone.focus();
+// return false to stop further processing
+return (false);
+}
+// If text_name is not null continue processing
+return (true);
+}
+-->
+</script>
+<script Language="JavaScript">
+<!-- 
+function Length_TextField_Validator()
+{
+
+if ((form_name.office.value.length < 10) || (form_name.office.value.length > 12))
+{
+
+mesg = "You have entered " + form_name.office.value.length + " character(s) office phone\n"
+mesg = mesg + "Valid entries are between 10 and 12 characters.\n"
+mesg = mesg + "Please verify your input and submit again."
+alert(mesg);
+// Place the cursor on the field for revision
+form_name.office.focus();
+// return false to stop further processing
+return (false);
+}
+// If text_name is not null continue processing
+return (true);
+}
+-->
+</script>
+<script Language="JavaScript">
+<!-- 
+function Length_TextField_Validator()
+{
+
+if ((form_name.mobile.value.length < 10) || (form_name.mobile.value.length > 12))
+{
+
+mesg = "You have entered " + form_name.mobile.value.length + " character(s) on mobile\n"
+mesg = mesg + "Valid entries are between 10 and 12 characters.\n"
+mesg = mesg + "Please verify your input and submit again."
+alert(mesg);
+// Place the cursor on the field for revision
+form_name.mobile.focus();
+// return false to stop further processing
+return (false);
+}
+// If text_name is not null continue processing
+return (true);
+}
+-->
+</script>
+</head>
+<body bgcolor="#999999">
+<table  bgcolor="#999999"><tr>
+<td widht=0><table >
+<h3>Haramaya University Personnel Management Form</h3><br>
+<tr><td>
+<table ><tr>
+<td><table  bgcolor="#999999">
+<tr><td>
+<form action="regestration.php"  method="post" onSubmit="return validate(this);">
+</td></tr>
+<tr><td>
+First Name:</td><td><input type="text" name="name" ></td>
+<td>sex:</td>
+           <td>
+<select name="sex">
+            <option >Male</option>
+            <option >Female</option>
+</select>
+</td></tr>
+<tr><td>Middle Name:</td><td><input type="text" name="midle" ></td>
+             <td>Registration Date:</td><td><input type="text" name="date"></td></tr>
+<tr><td>Last Name:</td><td> <input type="text" name="last" ></td>
+            <td>Birth Date</td><td><input type="text" name="birth"></td></tr>
+<tr><td>Age:</td><td><input type="text" name="age" ></td>
+          <td>JOA-Number</td><td><input type="text" name="job" ></td></tr></tr>
+<tr><td>Nationality:</td><td><input type="text" name="nation" ></td></tr>
+<tr><td>Marital Status:</td><td><input type="text" name="status" ></td></tr>    
+</table></td></tr></table>
+</td>
+<td><table  bgcolor="#999999"><tr><td><table ><tr><td>
+<h2><i>External Information</i></h2>
+<tr><td>Type of Education:</td><td><input type="text" name="education" ></td></tr>
+<tr><td>Department:             </td><td> <input type="text" name="department" ></td></tr>
+<tr><td>Previous Employee:           </td><td><input type="text" name="employee" ></td></tr>
+<tr><td>Position Title:           </td><td><input type="text" name="position" ></td></tr>
+<tr><td>Level Of Education:           </td><td><input type="text" name="level" ></td></tr>
+</td></tr></table></td></tr></table> </td>
+</table>
+</tr>
+<tr><td><table  bgcolor="#999999"><tr><td>
+<table><tr><td><h2><i>Permanet Address</i></h2></td></tr>                                                      
+<tr><td>country:</td><td><select name="term">
+            <option >Ethiopia</option>
+            <option >Canada</option>
+	    <option >India</option>
+</select>
+</td><td>Home Phone::</td><td><input type="text" name="phone" ></td></tr>
+<tr><td>state:</td><td><input type="text" name="state" ></td><td>Office phone::</td><td><input type="text" name="office" ></td></tr>
+<tr><td>Zone:             </td><td> <input type="text" name="zone" ></td></tr>
+<tr><td>City:           </td><td><input type="text" name="city" ></td><td>Mobile Phone::</td><td><input type="text" name="mobile" ></td></</tr>
+<tr><td>Woreda:   </td><td> <input type="text" name="woreda" ></td><td>Postal Address::</td><td><input type="text" name="postal"></td>
+</tr>
+<tr><td>Kebele:       </td><td><input type="text" name="kebele"></td><td>Applicant ID::</td><td><input type="text" name="applicant"></td></tr>
+</td></tr></table></td></tr></table></td>
+<tr><td align="center" bgcolor="#6666FF">
+<input type="submit"value="submit"> 
+ <input type="reset"value="Reset"> 
+  </td></tr></form> 
+  <form action="updaterecord.html" name="form_name" method="post">
+  <tr><td align="center" bgcolor="#6666FF"><input type="submit" value="update">   </td></tr></form>
+ 
+</table> 
+
+</form> 
+</td></tr>
+</td></tr></table></td></tr></table></td>
+</tr></tr>
+</table>
+</td></tr></tr>
+</table><br>
+<table align="center"><tr><td >Enter Employee ID Search</td><td bgcolor="#6666FF">
+ <form action="searchEmployee.php" method="post">
+ <input type="text" name="title"><input type="submit" value="search"></form></td><tr>
+ <tr><td >Enter Employee ID To Delete</td><td bgcolor="#6666FF">
+ <form action="deleterEmployee.php" method="post">
+ <input type="text" name="search"><input type="submit" value="delete"></form></td></tr></table>
+</body>
+<html>

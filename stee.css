@@ -1,0 +1,118 @@
+div.yes{
+	background:silver;
+	margin-top:0px;
+	margin-left:220px;
+	margin-right:20px;
+	margin-bottom:0px;
+	width:897px;
+	height:30px;
+}
+div.fayu{
+    background:silver;
+	margin-top:-30px;
+	margin-left:18px;
+	margin-right:-50px;
+	margin-bottom:0px;
+	width:232px;
+	height:840px;
+	}
+	div.fayuu{
+    background:silver;
+	margin-top:-30px;
+	margin-left:18px;
+	margin-right:-50px;
+	margin-bottom:0px;
+	width:232px;
+	height:850px;
+	}
+	iframe.ket{
+	        width:500px;
+			height:300px;
+			background:silver;
+			border:0;		
+	}
+	
+	iframe.fey{
+	        width:233px;
+			height:300px;
+			background:silver;
+			border:0;		
+	}
+	
+	div.target{
+	width:857px;
+	height:773px;
+	background:silver;
+	margin-left:260px;
+	margin-top:-770px;
+	}
+	div.targe{
+	width:857px;
+	height:773px;
+	background:silver;
+	margin-left:260px;
+	margin-top:-770px;
+	}
+	iframe.kets{
+	width:857px;
+	height:801px;
+	border:none;
+}
+div.target2{
+	width:650px;
+	height:773px;
+	background:silver;
+	margin-left:260px;
+	margin-top:-770px;
+	}
+	iframe.ketss{
+	width:650px;
+	height:773px;
+	border:none;
+}
+	div.right{
+	background:silver;
+	margin-top:-853px;
+	margin-left:1017px;
+	margin-right:50px
+	width:120px;
+	height:832px;
+	width:100px;
+}
+div.rights{
+	background:silver;
+	margin-top:-813px;
+	margin-left:917px;
+	margin-right:50px
+	width:120px;
+	height:802px;
+	width:200px;
+}
+iframe.ketifs{
+	background:silver;
+	width:450px;
+	height:50px;
+	border:none;
+}
+h1{color:green;font-family:Monotype Corsiva;}
+h3{color:red;font-family:Monotype Corsiva;}
+h2{color:#FFCFFFF;font-family:Monotype Corsiva;}
+a:link {color:blue; font-size:medium;
+       text-decoration:none;}      
+a:visited {color:blue;
+          text-decoration:none;}  
+a:hover {background-color:green;font-size:large;
+        text-decoration:none;} 
+a:active {color:red;} 
+#framemenu{
+	          background-color:#FFCC66; margin:-15px;}
+#framemenu ul{ margin-top:1px; padding-left:45px; padding-right:10px; line-height:20px;}
+#framemenu li { margin:0; padding:0; list-style:none; float:left; position:relative; border-bottom:30px solid #FFFFFF;}
+#framemenu ul li a {text-align:center; font-family:Verdana, Arial, Helvetica, sans-serif; text-decoration:none; width:120px; height:30px; display:block; color: green; border:1px #666699; padding:10px; border-left:1px solid #FF6666; border-top:2px solid #6666FF; border-right:2px solid silver; background:silver;}
+#framemenu ul ul{ position:absolute; visibility:hidden;}
+#framemenu ul li:hover ul{ visibility:visible;}
+#framemenu ul li a:hover
+{ background-color:silver; color:#006633; text-shadow:1px 1px 1px #000;
+
+}
+ 

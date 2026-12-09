@@ -1,0 +1,138 @@
+<html> 
+<head>
+<TITLE>Letting Only Numbers Pass to a Form Field</TITLE>
+<link rel="stylesheet" href="style.css">
+<script type="text/javascript">
+function validate(form){
+var number = form.number.value;
+var numbers = form.numbers.value;
+var requisition = form.requisition.value;
+var position = form.position.value;
+var section = form.section.value;
+var quality = form.quality.value;
+var quantity = form.quantity.value;
+var type = form.type.value;
+ <!--var  SecurityCode= form.SecurityCode.value-->
+var check = /^[a-zA-Z\ \']+$/;
+var isNumeric = /^[0-9]+$/;
+var emailExp = /^[\w\-\.\+]+\@[a-zA-Z0-9\.\-]+\.[a-zA-z0-9]{2,4}$/;
+ var check = /^[a-zA-Z\ \']+$/;
+ var isNumeric = /^[0-9]+$/;
+if (!isNumeric.test(number))
+  {
+  alert("Please Enter Only number For Your Job number  ");
+  return false;
+ }
+ var isNumeric = /^[0-9]+$/;
+ if (!isNumeric.test(numbers))
+  {
+  alert("Please Enter Only number For Your approval number  ");
+  return false;
+ }
+ if (!isNumeric.test(requisition))
+  {
+  alert("Please Enter Only number For Your requisition number  ");
+  return false;
+ }
+ var check = /^[a-zA-Z\ \']+$/;
+ if (!check.test(position))
+  {
+  alert("Please Enter Only Letters For Your position  ");
+  return false;
+ }
+ if (!check.test(section))
+  {
+  alert("Please Enter Only letter For Your requisition section  ");
+  return false;
+ }
+ if (!check.test(quality))
+  {
+  alert("Please Enter Only letter For Your quality  ");
+  return false;
+ }
+ if (!isNumeric.test(quantity))
+  {
+  alert("Please Enter Only number For Your quantity  ");
+  return false;
+ }
+ if (!check.test(type))
+  {
+  alert("Please Enter Only letter For Your requisition type  ");
+  return false;
+ }
+ 
+
+  
+ return true;
+}
+</script>
+
+
+</head>
+<body bgcolor="#999999">
+<table>
+<td>
+<table  bgcolor="#999999">
+<tr><td>
+<td>
+<pre>
+<I><h2 align="center">Employement Requisition</h2></I>
+<table>
+<tr><td>
+
+
+<table width=690 bgcolor="#999999">
+<form action="searchrequi.php"  method="post">
+Select your option</td><td><select name="searchTerm"><option>Requisition Number</option>
+        <option>Job Number</option>
+		<option>Approval Number</option>
+		<option>Requisition section</option>
+		<option>Type of Job</option></select>
+<tr><td>Enter search Job number </td><td> <input type="text" name="number"></td>
+<td><input type="submit"value="search"></td></tr>
+</form>
+<form  action="deleterequi.php" method="post">
+<tr><td>Enter Job_number to delete title</td><td> <input type="text" name="number"></td>
+<td><input type="submit"value="Delete"></td></tr>
+</form>
+</table></td></tr><tr><td>
+<table width=690 bgcolor="#CCCCCC">
+<form action="requisition.php" method="post" onSubmit="return validate(this);">
+<tr><td> Job Number </td><td> <input type="text" name="number"  ></td>
+<td>Approval Number</td><td> <input type="text" name="numbers"   ></td><br>
+</tr>
+<tr><td>
+Requisition Number:  </td><td>  <input type="text" name="requisition"   ><br></td>
+<td>position:</td><td><input type="text" name="position"  ></td></tr>
+<tr><td>
+Requisition section:  </td><td>  <input type="text" name="section" ><br></td>
+<td>qualification:</td><td><input type="text" name="quality"  ></td></tr>
+<tr><td>
+Quantity: </td><td> <input type="text" name="quantity" ><br>
+</td><td>Terms of Employee</td><td><select name="terms"><br>
+                  <option >Temporary</option>
+                  <option >Permenent</option>
+                   <option >Contrat</option>
+                  </select></td></tr>
+<tr><td>
+Requisition type: </td><td><input type="text" name="type"  ><br></td><td>
+Requisition Date: </td><td><input type="text" name="date"> </td></tr>
+<tr><td>Type of Job </td><td> <select name="job">
+                  <option >Administration</option>
+                  <option >Acadamic</option>
+                
+                  </select></td></tr>
+</td></tr>
+<tr><td align="center" bgcolor="#666666">
+<input type="submit" value="Register"> 
+<input type="reset"value="Reset"> 
+</td></tr></form></table>
+</td></tr>
+</table>
+</table>
+</pre>
+
+</td>
+</table>
+</body>
+<html>

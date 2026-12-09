@@ -1,0 +1,94 @@
+<html> 
+<head><link rel="stylesheet" href="style.css">
+<script type="text/javascript">
+function validate(form){
+var JOA = form.joa.value;
+var type = form.type.value;
+var screen = form.screen.value;
+var fulname = form.fullname.value;
+var gpa = form.gpa.value;
+var number = form.number.value;
+var applicant = form.applicant.value;
+
+ <!--var  SecurityCode= form.SecurityCode.value-->
+var check = /^[a-zA-Z\ \']+$/;
+var isNumeric = /^[0-9]+$/;
+var emailExp = /^[\w\-\.\+]+\@[a-zA-Z0-9\.\-]+\.[a-zA-z0-9]{2,4}$/;
+ var check = /^[a-zA-Z\ \']+$/;
+ var isNumeric = /^[0-9]+$/;
+if (!isNumeric.test(JOA))
+  {
+  alert("Please Enter Only number for JOA  ");
+  return false;
+ }
+ var isNumeric = /^[0-9]+$/;
+ if (!check.test(type ))
+  {
+  alert("Please Enter Only letter for type  ");
+  return false;
+ }
+ 
+ var check = /^[a-zA-Z\ \']+$/;
+ 
+ if (!check.test( screen))
+  {
+  alert("Please Enter Only letter For Your screening Type  ");
+  return false;
+ }
+ if (!check.test(fulname))
+  {
+  alert("Please Enter Only letter for fullname  ");
+  return false;
+ }
+ if (!isNumeric.test(gpa))
+  {
+  alert("Please Enter Only number for gpa  ");
+  return false;
+ }
+if (!isNumeric.test(number))
+  {
+  alert("Please Enter Only number for score");
+  return false;
+ }
+ if (!isNumeric.test(applicant))
+  {
+  alert("Please Enter Only letter for applicant ID");
+  return false;
+ }
+ 
+ return true;
+}
+</script>
+</head>
+<body bgcolor="silver">
+<h6 align="center"><i>Haramaya University Personnel requiritment and placement subsystems</i></h6>
+<table ><tr><td width=500>
+ <h4 align="center" ><I>Please Fill This Applicant Screening Form </I></h4>
+<table  align="center">
+<table bgcolor="silver" align="center"><tr>
+<td><table align="center"  ><tr><td>
+<table ><tr>
+<td><table  bgcolor="#999999" align="center">
+<tr><td>
+<form action="screening.php" method="post" onSubmit="return validate(this);">
+</td></tr>
+<tr><td>JOA-Number:</td><td><input type="text" name="joa"></td><td>score:</td><td><input type="text" name="number"></td></tr>
+<tr><td>Announcement Type:</td><td><input type="text" name="type"></td>
+<td>screeninig Type:</td><td><input type="text" name="screen"></td></tr>
+<tr><td>Applicant Full name:</td><td><input type="text" name="fullname"></td>
+<td>weigt(CGPA):</td><td><input type="text" name="gpa"></td><tr><td>Applicant_ID:</td><td><input type="text" name="applicant"></td>
+<td>Date:</td><td> <input type="text" name="date"></td></tr>
+</tr>
+
+</table></td></tr><td align="center" bgcolor="#666666">
+<input type="submit"value="save "> 
+<input type="reset"value="Reset"> 
+</td></tr></table>
+</tr>
+</tr></tr></table>
+</table>
+</td><td>
+
+</table>
+</body>
+<html>

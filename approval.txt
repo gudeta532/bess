@@ -1,0 +1,54 @@
+<html> 
+<head><link rel="stylesheet" href="style.css">
+</head>
+<body bgcolor="xxfffff">
+<img src="logo[1].jpg" border="0" width="2000" height="100"/>
+
+<table border=1>
+<tr><td><img src="HU Registrar.jpg" border="0" width="350" height="680"/></td>
+<td>
+<table border=8 bgcolor="pink">
+<tr><td>
+<td>
+<pre>
+<form action="insert.php" method="post">
+
+<I><h2>Requisition Approval</h2></I>
+
+<table border=1>
+<tr><td>
+<table>
+<tr><td>Requisition Number</td><td> <input type="text" name="number"></td>
+<td><input type="submit"value="search"></td></tr>
+</table>
+</td></tr>
+</table>
+<table border=1><tr><td>
+<table >
+<tr><td>
+Requisition section:  </td><td>  <input type="text" name="section"><br></td><td></td></tr>
+<tr><td>
+Quantity: </td><td> <input type="text" name="quantity"><br></td></tr>
+<tr><td>
+Requisition type: </td><td><input type="text" name="type"><br></td></tr>
+<tr><td>
+Requisition Date: </td><td><select name="reuisition"><br>
+                  <option >Administrator</option>
+                  <option >Academic</option>
+                  </select> </td></tr>
+<tr><td>
+Approved:  </td><td><input type="text" name="quantity"><br> </td></tr>
+<tr><td>
+Approved Date: </td><td><select name="date"><br>
+                  <option >Administrator</option>
+                  <option >Academic</option>
+                  </select>   </td></tr>
+</td></tr></table>
+</table>
+</table>
+</pre>
+<input type="submit"value="Register"> 
+<input type="reset"value="Reset"> 
+</td>
+</body>
+<html>

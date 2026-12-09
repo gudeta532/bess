@@ -1,0 +1,139 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>demonstrate div</title>
+<link rel="stylesheet" href="stee.css">
+</head>
+<body bgcolor="#CCCCCC">
+     <img src="logo[1].jpg" alt="logo" border="0" width="1265px" height="100px"/>
+
+<table bgcolor="#99FFFF"  width=1265><tr>
+<td bgcolor="orange" width=550><div title="homepage"><a href="history.html" target="main"> Home</a></div></td>
+<td bgcolor="orange" width=550><div title="About Us"><a href="about.html" target="main"><b><I>About Us </I></b></a></div></td>
+<td bgcolor="orange" width=550><div title="About Developer"><a href="aboutus.html" target="main"><b><I>About Developer</I></b></a></div></td>
+<td bgcolor="orange" width=550><div title="photo Gallary"><a href="history.html" target="main"> Photo Galary</a></div></td>
+<td bgcolor="orange" width=550><div title="contact Us"><a href="contact.html" target="main">Contact Us</a></div></td>
+<td bgcolor="orange" width=550><div title="Help"><a href="help.html" target="main"> Help</a></div></td>
+
+</tr></table>
+
+	<div class="yes" align="center">
+	<a href="http://news.yahoo.com" target="main">Yahoo News </a> | <a href="http://www.cnn.com" target="main">Cable News Network </a> | <a href="http://www.guardian.co.uk" target="main">The guardian </a>
+	
+	</div>
+	<div class="fayu">
+	<a href="nnn.html" target="main"></a><br>
+
+<tr><td>
+<table >  <form action="enter.php" method="post">
+        
+<img src="imgres.jpg" width=240 height=150>
+<tr><td width=300><label for="name" class="Styled">UserName:</label></td><td><input type="text" name="Username"></td></tr>
+<tr><td width=300> <label for="id" class="Styled">Password:</label></td><td><input type="password" name="password"></td></tr>
+<tr><td colspan="2" align="right"><input type="submit" value="Login" id="Login"></td></tr></form></table></td></tr>
+
+<tr><td>
+        <table> <form action="f.php" method="post">
+<tr><td bgcolor="yellow"width=300 height=70>Please Create your Account Here If you Have Not!!!</td></tr> 
+<tr><td>Enter your First Name:</td><td><input type="text" name="username"></td></tr>
+<tr><td>Enter your Last Name:</td><td> <input type="text" name="lname"></td></tr>
+<tr><td>Enter your  Email:   </td><td> <input type="text" name="email"></td></tr>	
+<tr><td>Enter your password  :</td><td><input type="password" name="password"></td></tr>
+<tr><td><input type="submit" value="Sign up"/>
+  <td colspan="2" align="right"><input type="reset" value="Delete" ></td>
+  <td><form action="Sign Out.php" method="post"></td>
+</table></form>
+</td></tr>
+
+	
+	</div>
+	<div class="target">
+	<iframe name="main" class="kets">
+
+
+	this is target
+	</iframe>
+
+	</div>
+	<div class="right">
+
+
+
+<script language="JavaScript1.2">
+var variableslide=new Array()
+//variableslide[x]=["path to image", "OPTIONAL link for image", "OPTIONAL text description (supports HTML tags)"]
+variableslide[0]=['HU Registrar.jpg','','']
+variableslide[1]=['HU Registrar.jpg','','']
+variableslide[2]=['HU Registrar.jpg','','']
+variableslide[3]=['Administration.jpg','','']
+variableslide[4]=['b.jpg','','']
+variableslide[5]=['c.jpg','','']
+variableslide[6]=['HU Registrar.jpg','','']
+variableslide[7]=['e.jpg','','']
+variableslide[8]=['enter.jpg','','']
+variableslide[9]=['HU Registrar.jpg','','']
+variableslide[10]=['HU Registrar.jpg','','']
+variableslide[11]=['feyi.jpg','','']
+variableslide[12]=['images.jpg','','']
+variableslide[13]=['IMG0318A.jpg','','']
+variableslide[14]=['IMG0318A.jpg','','']
+
+
+
+var slidewidth='200px' //set to width of LARGEST image in your slideshow
+var slideheight='300px' //set to height of LARGEST iamge in your slideshow, plus any text description
+var slidebgcolor='red'
+var slidedelay=1000
+var ie=document.all
+var dom=document.getElementById
+
+for (i=0;i<variableslide.length;i++){
+var cacheimage=new Image()
+cacheimage.src=variableslide[i][0]
+}
+
+var currentslide=0
+
+function rotateimages(){
+contentcontainer='<center>'
+if (variableslide[currentslide][1]!="")
+contentcontainer+='<a href="'+variableslide[currentslide][1]+'">'
+contentcontainer+='<img src="'+variableslide[currentslide][0]+'" border="0" vspace="3">'
+if (variableslide[currentslide][1]!="")
+contentcontainer+='</a>'
+contentcontainer+='</center>'
+if (variableslide[currentslide][2]!="")
+contentcontainer+=variableslide[currentslide][2]
+
+if (document.layers){
+crossrotateobj.document.write(contentcontainer)
+crossrotateobj.document.close()
+}
+else if (ie||dom)
+crossrotateobj.innerHTML=contentcontainer
+if (currentslide==variableslide.length-1) currentslide=0
+else currentslide++
+setTimeout("rotateimages()",slidedelay)
+}
+
+if (ie||dom)
+document.write('<div id="slidedom" style="width:'+slidewidth+';height:'+slideheight+'; background-color:'+slidebgcolor+'"></div>')
+
+function start_slider(){
+crossrotateobj=dom? document.getElementById("slidedom") : ie? document.all.slidedom : document.slidensmain.document.slidenssub
+if (document.layers)
+document.slidensmain.visibility="show"
+rotateimages()
+}
+
+if (ie||dom)
+start_slider()
+else if (document.layers)
+window.onload=start_slider
+
+</script>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<html> 
+<head><link rel="stylesheet" href="style.css">
+<script type="text/javascript">
+function validate(form){
+var number = form.date1.value;
+var job = form.quantity.value;
+var name = form.type.value;
+ <!--var  SecurityCode= form.SecurityCode.value-->
+var check = /^[a-zA-Z\ \']+$/;
+var isNumeric = /^[0-9]+$/;
+var emailExp = /^[\w\-\.\+]+\@[a-zA-Z0-9\.\-]+\.[a-zA-z0-9]{2,4}$/;
+ var check = /^[a-zA-Z\ \']+$/;
+ var isNumeric = /^[0-9]+$/;
+if (!isNumeric.test(number))
+  {
+  alert("Please Enter Only number For Your job-number  ");
+  return false;
+ }
+ var isNumeric = /^[0-9]+$/;
+ if (!check.test(job))
+  {
+  alert("Please Enter Only letter for Position Tilte  ");
+  return false;
+ }
+ 
+ var check = /^[a-zA-Z\ \']+$/;
+ 
+ if (!check.test(name))
+  {
+  alert("Please Enter Only letter For Department  ");
+  return false;
+ }  
+ return true;
+}
+</script>
+<script type="text/javascript">
+<!--
+function alpha(e) {
+var k;
+document.all ? k = e.keyCode : k = e.which;
+return ((k > 64 && k < 91) || (k > 96 && k < 123) || k == 8);
+alert('not char');
+}
+// -->
+</script>
+<SCRIPT language=Javascript>
+      <!--
+      function isNumberKey(evt)
+      {
+         var charCode = (evt.which) ? evt.which : event.keyCode
+         if (charCode > 31 && (charCode < 48 || charCode > 57))
+            return false;
+
+         return true;
+      }
+      //-->
+   </SCRIPT>
+</head>
+<body bgcolor="#999999">
+<table>
+<tr>
+<td>
+<h2 align="center">Haramaya University Requiritment And Placement Subsystems</h2>
+<table  bgcolor="#999999" width=0 heght=0>
+<tr><td>
+
+<h2 align="center"><I>Employement Placement Form</I></h2>								
+<table>
+<tr><td>
+
+<table width=450 bgcolor="#999999">
+<form action="searchplacement.php"  method="post">
+<tr><td>Enter search </td><td> <input type="text" name="number"></td>
+<td><input type="submit"value="search"></td></tr>
+</form>
+<form  action="deleteplacement.php" method="post">
+<tr><td>Enter Job_number to delete </td><td> <input type="text" name="number"></td>
+<td><input type="submit"value="Delete"></td></tr>
+</form>
+</table>
+
+</td></tr>
+</table>
+<table  width=450 align="center" bgcolor="#999999"><tr><td>
+<table>
+<form action="insertplacement.php" method="post" onSubmit="return validate(this);">
+  <h4 >Fill The Following To Register:</h4>
+<tr><td>JOA-Number:</td><td> <input type="text" name="date1" ></td>
+<td>Type of Employee: </td><td><select name="reuisition">
+                  <option >Administration </option>
+                  <option >Academic</option>
+                  
+                  </select></td></tr>
+<tr><td>Employee ID:  </td><td>  <input type="text" name="section" ><br></td>
+<td>Terms of Employee:  </td><td><select name="requisition">
+                  <option >Permanent </option>
+                  <option >Temporary</option>
+                  <option >contrat</option>
+                  </select> </td></tr>
+<tr><td>Position Title: </td><td> <input type="text" name="quantity" ><br></td></tr>
+<tr><td>Department: </td><td><input type="text" name="type"  ><br></td></tr>
+</td></tr></table></td></tr>
+<tr><td align="center" bgcolor="#3366FF"><input type="submit"value="Place"> 
+<input type="reset"value="Reset"> </td></tr>
+</table>
+</td>
+</tr>
+</table></td></tr>
+</form>
+</table>
+</body>
+<html>

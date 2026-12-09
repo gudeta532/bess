@@ -1,0 +1,276 @@
+<html> 
+<head><link rel="stylesheet" href="style.css">
+<script language = "Javascript">
+/**
+ * DHTML date validation script. Courtesy of SmartWebby.com (http://www.smartwebby.com/dhtml/datevalidation.asp)
+ */
+// Declaring valid date character, minimum year and maximum year
+var dtCh= "/";
+var minYear=1900;
+var maxYear=2100;
+
+function isInteger(s){
+	var i;
+    for (i = 0; i < s.length; i++){   
+        // Check that current character is number.
+        var c = s.charAt(i);
+        if (((c < "0") || (c > "9"))) return false;
+    }
+    // All characters are numbers.
+    return true;
+}
+
+function stripCharsInBag(s, bag){
+	var i;
+    var returnString = "";
+    // Search through string's characters one by one.
+    // If character is not in bag, append to returnString.
+    for (i = 0; i < s.length; i++){   
+        var c = s.charAt(i);
+        if (bag.indexOf(c) == -1) returnString += c;
+    }
+    return returnString;
+}
+
+function daysInFebruary (year){
+	// February has 29 days in any year evenly divisible by four,
+    // EXCEPT for centurial years which are not also divisible by 400.
+    return (((year % 4 == 0) && ( (!(year % 100 == 0)) || (year % 400 == 0))) ? 29 : 28 );
+}
+function DaysArray(n) {
+	for (var i = 1; i <= n; i++) {
+		this[i] = 31
+		if (i==4 || i==6 || i==9 || i==11) {this[i] = 30}
+		if (i==2) {this[i] = 29}
+   } 
+   return this
+}
+
+function isDate(dtStr){
+	var daysInMonth = DaysArray(12)
+	var pos1=dtStr.indexOf(dtCh)
+	var pos2=dtStr.indexOf(dtCh,pos1+1)
+	var strMonth=dtStr.substring(0,pos1)
+	var strDay=dtStr.substring(pos1+1,pos2)
+	var strYear=dtStr.substring(pos2+1)
+	strYr=strYear
+	if (strDay.charAt(0)=="0" && strDay.length>1) strDay=strDay.substring(1)
+	if (strMonth.charAt(0)=="0" && strMonth.length>1) strMonth=strMonth.substring(1)
+	for (var i = 1; i <= 3; i++) {
+		if (strYr.charAt(0)=="0" && strYr.length>1) strYr=strYr.substring(1)
+	}
+	month=parseInt(strMonth)
+	day=parseInt(strDay)
+	year=parseInt(strYr)
+	if (pos1==-1 || pos2==-1){
+		alert("The date format should be : mm/dd/yyyy")
+		return false
+	}
+	if (strMonth.length<1 || month<1 || month>12){
+		alert("Please enter a valid month")
+		return false
+	}
+	if (strDay.length<1 || day<1 || day>31 || (month==2 && day>daysInFebruary(year)) || day > daysInMonth[month]){
+		alert("Please enter a valid day")
+		return false
+	}
+	if (strYear.length != 4 || year==0 || year<minYear || year>maxYear){
+		alert("Please enter a valid 4 digit year between "+minYear+" and "+maxYear)
+		return false
+	}
+	if (dtStr.indexOf(dtCh,pos2+1)!=-1 || isInteger(stripCharsInBag(dtStr, dtCh))==false){
+		alert("Please enter a valid date")
+		return false
+	}
+return true
+}
+
+function ValidateForm(){
+	var dt=document.frmSample.Announcemet_date
+	if (isDate(dt.value)==false){
+		dt.focus()
+		return false
+	}
+    return true
+ }
+
+</script>
+<script type="text/javascript">
+<!--
+function alpha(e) {
+var k;
+document.all ? k = e.keyCode : k = e.which;
+return ((k > 64 && k < 91) || (k > 96 && k < 123) || k == 8);
+alert('not char');
+}
+// -->
+</script>
+<SCRIPT language=Javascript>
+      <!--
+      function isNumberKey(evt)
+      {
+         var charCode = (evt.which) ? evt.which : event.keyCode
+         if (charCode > 31 && (charCode < 48 || charCode > 57))
+            return false;
+
+         return true;
+      }
+      //-->
+   </SCRIPT>
+
+<script type="text/javascript">
+function validate(form){
+var number = form.number.value;
+var numbers = form.announ.value;
+var announce = form.type.value;
+var Job = form.title.value;
+var responsible = form.responsible.value;
+var quality = form.qualification.value;
+var exprience= form.exprience.value;
+var salary = form.salar.value;
+var gpa = form.gpa.value;
+var quantity = form.quantity.value;
+ <!--var  SecurityCode= form.SecurityCode.value-->
+var check = /^[a-zA-Z\ \']+$/;
+var isNumeric = /^[0-9]+$/;
+var emailExp = /^[\w\-\.\+]+\@[a-zA-Z0-9\.\-]+\.[a-zA-z0-9]{2,4}$/;
+ var check = /^[a-zA-Z\ \']+$/;
+if (!isNumeric.test(number))
+  {
+  alert("Please Enter Only numbres For Your Job number  ");
+  return false;
+ }
+ var check = /^[a-zA-Z\ \']+$/;
+ 
+ if (!check.test(numbers))
+  {
+  alert("Please Enter Only letter For Your announced person  ");
+  return false;
+ }
+var check = /^[a-zA-Z\ \']+$/;
+ 
+ if (!check.test(announce))
+  {
+  alert("Please Enter Only letter For Your announcement type  ");
+  return false;
+ }
+ if (!check.test(Job))
+  {
+  alert("Please Enter Only letter For Your Job title  ");
+  return false;
+ }
+  if (!check.test(responsible))
+  {
+  alert("Please Enter Only letter For Your Duities and responsibilities  ");
+  return false;
+ }
+  if (!check.test(quality))
+  {
+  alert("Please Enter Only letter For Your quality  ");
+  return false;
+ }
+  if (!check.test(exprience))
+  {
+  alert("Please Enter Only letter For Your Exprience  ");
+  return false;
+ }
+  if (!isNumeric.test(salary))
+  {
+  alert("Please Enter Only letter For Your salary  ");
+  return false;
+ }
+  if (!isNumeric.test(gpa))
+  {
+  alert("Please Enter Only letter For Your Maximum GPA  ");
+  return false;
+ }
+  if (!isNumeric.test(quantity))
+  {
+  alert("Please Enter Only letter For Your quantity  ");
+  return false;
+ }
+  
+ return true;
+}
+</script>
+</head>
+<body bgcolor="#999999">
+<h4>Vacance announcement form</h4>
+<table  bgcolor="#CCCCCC">
+<tr>
+<td bgcolor="green" align="center">
+<form action="searchannounce.php" method="post">
+Search with Job number:<input type="text" name="announ"> <input type="submit" value="search"></form>
+<form action="deleteannounce.php" method="post">
+Delete with Job number:<input type="text" name="announ"><input type="submit" value="Delete"></form>
+</td></tr>
+<tr><td>
+<table align="center"><tr><td>
+<table ><tr>
+
+<td><table width=100 height=100 bgcolor="#CCCCCC">
+
+<tr><td>
+<form action="announcement.php" name="frmSample" method="post"  onSubmit="return validate(this);" onSubmit="return ValidateForm()" >
+<I><h4>INFORMATION ANNOUNCEMENT FORM</h4></I></td></tr>
+<tr><td>Job number:</td><td><input type="text" name="number" ></td></tr>
+<tr><td>Announced by:</td><td><input type="text" name="announ" ></td></tr>
+<tr><td>Announcement type:             </td><td> <input type="text" name="type" onkeypress="return validate(this);"></td></tr>
+<tr><td>Job title:           </td><td><input type="text" name="title" onkeypress="return alpha(event)"></td></tr>
+
+
+
+</table></td></tr></table>
+</td>
+
+<td><table  bgcolor="#CCCCCC"><tr><td><table width=100 height=100 ><tr><td>
+<tr><td><h2><i>Registration schedule</i><h2></td></tr>
+<tr><td>From date:</td><td><input type="text" name="start"></td></tr>
+<tr><td>To date:             </td><td> <input type="text" name="end"></td></tr>
+ 
+</td></tr></table></td></tr></table></td>
+</tr>
+
+<tr><td><table  bgcolor="#CCCCCC"><tr><td>
+<table><tr><td>
+<tr><td>Duities and responsibilities:</td><td><input type="text" name="responsible" onkeypress="return alpha(event)"></td></tr>
+<tr><td>Qualification:</td><td><input type="text" name="qualification" onkeypress="return alpha(event)"></td></tr>
+<tr><td>Exprience:             </td><td> <input type="text" name="exprience" onkeypress="return alpha(event)"></td></tr>
+<tr><td>Salary:           </td><td><input type="text" name="salar" onkeypress="return isNumberKey(event)"></td></tr>
+<tr><td>minimum GPA:   </td><td> <input type="text" name="gpa" onkeypress="return isNumberKey(event)"></td></tr>
+<tr><td>Quantity:       </td><td><input type="text" name="quantity" onkeypress="return isNumberKey(event)"></td></tr>
+<tr><td>Terms of Employee:</td><td><select name="term">
+            <option >Permenent</option>
+            <option >Temporary</option>
+	    <option >Contract</option>
+</select></td></tr> 
+<tr><td>Gender:</td><td><select name="sex">
+            <option >Male</option>
+            <option >Female</option>
+</select></td></tr>  
+</td></tr></table></td></tr></table></td>
+
+<td><table  bgcolor="#CCCCCC"><tr><td><table ><tr><td>
+
+<tr><td>Announcement date:</td><td><input type="text" name="Announcemet_date"></td></tr>
+<tr><td>Registration Start:             </td><td> <input type="text" name="Rstart"></td></tr>
+<tr><td>Registration End:           </td><td><input type="text" name="Rend"></td></tr>
+ 
+<tr>
+<tr><td>           </td></tr>
+<tr><td>             </td></tr>
+<tr><td>            </td></tr>
+<tr bgcolor="green">
+<td align="center">
+</td></tr></tr>
+</table><td>
+
+</td></td></tr></tr>
+</table>
+</table>
+</table>
+<table><tr><td bgcolor="#3399FF">
+<td><input type="submit"value="Insert"> </td> 
+<td><input type="reset"value="Reset"> </form></td></td><td><form action="upddpp.html" method="post"><td><input type="submit"value="Update"></td></form></tr></table>
+</body>
+<html>
